@@ -1,11 +1,11 @@
 {
   "apps": {
     "beerwaves": {
-      "versionName": "1.51",
-      "versionCode": 52,
-      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/beerwaves-v1.51.apk",
-      "whatsNew": "Pro version byline under app name; update continues automatically after install permission",
-      "sha256": "3cbd7b3480e395c6c1146422ec793ebf7f98e57a348cfecfbc2d76c56675db7c",
+      "versionName": "1.52",
+      "versionCode": 53,
+      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/beerwaves-v1.52.apk",
+      "whatsNew": "Update check on return to app; byline fits fully",
+      "sha256": "09bf3d18912f8b358b90c511575d549fad7c95b762e44826bc5f953f848f97b9",
       "size": 3674980
     }
   }
