@@ -1,12 +1,12 @@
 {
   "apps": {
     "beerwaves": {
-      "versionName": "1.52",
-      "versionCode": 53,
-      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/beerwaves-v1.52.apk",
-      "whatsNew": "Update check on return to app; byline fits fully",
-      "sha256": "09bf3d18912f8b358b90c511575d549fad7c95b762e44826bc5f953f848f97b9",
-      "size": 3674980
+      "versionName": "1.53",
+      "versionCode": 54,
+      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/beerwaves-v1.53.apk",
+      "whatsNew": "Bottom card always shows station name and status",
+      "sha256": "adbc46a8d3df11c3705369ba51aabafd05569d011496f813c01db79832dcd0bf",
+      "size": 3679076
     }
   }
 }
