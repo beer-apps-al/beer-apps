@@ -7,6 +7,14 @@
       "whatsNew": "Update check on return from background",
       "sha256": "53a3f9ff68ace7475821db068b65affb84e487a2f4d014f1ab50579919ed15c0",
       "size": 3679076
+    },
+    "beervault": {
+      "versionName": "2.9",
+      "versionCode": 20,
+      "apk": "https://github.com/beer-apps-al/beer-apps/releases/download/beervault-v2.9/beervault-v2.9.apk",
+      "whatsNew": "Auto-update via GitHub: the app now checks for new versions itself and offers to download and install them. Check manually in Settings → Check for updates.",
+      "sha256": "a119db7aa6184d2cc7cc8da065c590b0b0fdd54e23e7cbf73849ac69661f6bdf",
+      "size": 67020888
     }
   }
 }
