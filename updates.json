@@ -23,6 +23,14 @@
       "whatsNew": "Auto-update added: new versions arrive by themselves with a dialog, APK saved to Download",
       "sha256": "7344522d32e81d7eaaeaac3301f5d9abccfe508ee2ff3a70c40842f23cd8b0aa",
       "size": 407126
+    },
+    "pdfscanner": {
+      "versionName": "1.30",
+      "versionCode": 31,
+      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/pdfscanner-v1.30.apk",
+      "whatsNew": "Auto-update: new versions arrive by themselves",
+      "sha256": "3a3b202d31d888df664af4c7d5a7ad0f3b3a9de0400567a54c60121c3e88c295",
+      "size": 1543894
     }
   }
 }
