@@ -9,11 +9,11 @@
       "size": 3679076
     },
     "beervault": {
-      "versionName": "2.9",
-      "versionCode": 20,
-      "apk": "https://github.com/beer-apps-al/beer-apps/releases/download/beervault-v2.9/beervault-v2.9.apk",
-      "whatsNew": "Auto-update via GitHub: the app now checks for new versions itself and offers to download and install them. Check manually in Settings → Check for updates.",
-      "sha256": "a119db7aa6184d2cc7cc8da065c590b0b0fdd54e23e7cbf73849ac69661f6bdf",
+      "versionName": "3.0",
+      "versionCode": 21,
+      "apk": "https://github.com/beer-apps-al/beer-apps/releases/download/beervault-v3.0/beervault-v3.0.apk",
+      "whatsNew": "Clearer Save screenshot dialog with visible gallery/paste buttons",
+      "sha256": "536b526f8bc53616b56eb2329c0b37bf87ac3cef8ac663c72591efb714977051",
       "size": 67020888
     }
   }
