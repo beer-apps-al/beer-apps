@@ -15,6 +15,14 @@
       "whatsNew": "Clearer Save screenshot dialog with visible gallery/paste buttons",
       "sha256": "536b526f8bc53616b56eb2329c0b37bf87ac3cef8ac663c72591efb714977051",
       "size": 67020888
+    },
+    "tappro": {
+      "versionName": "1.17",
+      "versionCode": 18,
+      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/tappro-v1.17.apk",
+      "whatsNew": "Auto-update added: new versions arrive by themselves with a dialog, APK saved to Download",
+      "sha256": "7344522d32e81d7eaaeaac3301f5d9abccfe508ee2ff3a70c40842f23cd8b0aa",
+      "size": 407126
     }
   }
 }
