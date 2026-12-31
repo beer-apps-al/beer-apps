@@ -31,6 +31,14 @@
       "whatsNew": "Auto-update: new versions arrive by themselves",
       "sha256": "3a3b202d31d888df664af4c7d5a7ad0f3b3a9de0400567a54c60121c3e88c295",
       "size": 1543894
+    },
+    "pdfdepot": {
+      "versionName": "1.45",
+      "versionCode": 46,
+      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/pdf-depot-v1.45.apk",
+      "whatsNew": "Auto-update added: new versions arrive by themselves with a dialog, APK saved to Download",
+      "sha256": "7c3e58d7fefee5c7770c77b92f347ccece331f5eeac7f5551e4bc6dea22cad63",
+      "size": 18833885
     }
   }
 }
