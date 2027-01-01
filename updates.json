@@ -33,12 +33,12 @@
       "size": 1543894
     },
     "pdfdepot": {
-      "versionName": "1.45",
-      "versionCode": 46,
-      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/pdf-depot-v1.45.apk",
-      "whatsNew": "Auto-update added: new versions arrive by themselves with a dialog, APK saved to Download",
-      "sha256": "7c3e58d7fefee5c7770c77b92f347ccece331f5eeac7f5551e4bc6dea22cad63",
-      "size": 18833885
+      "versionName": "1.46",
+      "versionCode": 47,
+      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/pdf-depot-v1.46.apk",
+      "whatsNew": "Split: tap a part card in Preview to see all its pages; new Select pages mode — mark pages by thumbnails and extract them",
+      "sha256": "2003f38a364a8ceea8bef98ccf2efcc42268d1d28e3235fa9856e0cafb8d161b",
+      "size": 18842077
     },
     "beertorr": {
       "versionName": "1.35",
