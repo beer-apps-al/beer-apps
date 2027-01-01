@@ -41,11 +41,11 @@
       "size": 18842077
     },
     "beertorr": {
-      "versionName": "1.35",
-      "versionCode": 36,
-      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/beertorr-v1.35.apk",
-      "whatsNew": "External subtitles auto-search (RU/EN). Ad blocking in browser.",
-      "sha256": "7a390843c742409b2b6a740a9829314f346d083c3db8a9dfaa5fc8462e3c625c",
+      "versionName": "1.36",
+      "versionCode": 37,
+      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/beertorr-v1.36.apk",
+      "whatsNew": "Faster video start. Browser: Chrome identity, Cloudflare checks and NHL.com fixed.",
+      "sha256": "f44e915b54ece0f81a06149cfdc05a7f4fbea120e8306ad75461017037916430",
       "size": 14184862
     }
   }
