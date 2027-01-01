@@ -9,12 +9,12 @@
       "size": 3679076
     },
     "beervault": {
-      "versionName": "3.2",
-      "versionCode": 23,
-      "apk": "https://github.com/beer-apps-al/beer-apps/releases/download/beervault-v3.2/beervault-v3.2.apk",
-      "whatsNew": "Threads video download",
-      "sha256": "0436757a303a73de23dbdce5383ed675ac4a92adcdc8e965ece6c2f9d74e1f32",
-      "size": 67020888
+      "versionName": "3.3",
+      "versionCode": 24,
+      "apk": "https://github.com/beer-apps-al/beer-apps/releases/download/beervault-v3.3/beervault-v3.3.apk",
+      "whatsNew": "Correct platform in error messages; text posts stay link only",
+      "sha256": "2cf723066e255ed0cf7bcf2c211e758eaf0575a0b4b11441e4e7336eb43b1887",
+      "size": 67024984
     },
     "tappro": {
       "versionName": "1.17",
