@@ -39,6 +39,14 @@
       "whatsNew": "Auto-update added: new versions arrive by themselves with a dialog, APK saved to Download",
       "sha256": "7c3e58d7fefee5c7770c77b92f347ccece331f5eeac7f5551e4bc6dea22cad63",
       "size": 18833885
+    },
+    "beertorr": {
+      "versionName": "1.34",
+      "versionCode": 35,
+      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/beertorr-v1.34.apk",
+      "whatsNew": "Browser toolbar icons 15% larger. Auto-update via GitHub.",
+      "sha256": "1e78de6829b91a57815bb1198d13e8b836b8e9bd99eec975aa7cfea857ae07cd",
+      "size": 13885766
     }
   }
 }
