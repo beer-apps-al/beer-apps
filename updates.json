@@ -41,12 +41,12 @@
       "size": 18833885
     },
     "beertorr": {
-      "versionName": "1.34",
-      "versionCode": 35,
-      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/beertorr-v1.34.apk",
-      "whatsNew": "Browser toolbar icons 15% larger. Auto-update via GitHub.",
-      "sha256": "1e78de6829b91a57815bb1198d13e8b836b8e9bd99eec975aa7cfea857ae07cd",
-      "size": 13885766
+      "versionName": "1.35",
+      "versionCode": 36,
+      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/beertorr-v1.35.apk",
+      "whatsNew": "External subtitles auto-search (RU/EN). Ad blocking in browser.",
+      "sha256": "7a390843c742409b2b6a740a9829314f346d083c3db8a9dfaa5fc8462e3c625c",
+      "size": 14184862
     }
   }
 }
