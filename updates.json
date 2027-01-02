@@ -49,12 +49,12 @@
       "size": 14201246
     },
     "beertorrtv": {
-      "versionName": "2.4",
-      "versionCode": 44,
-      "apk": "https://github.com/beer-apps-al/beer-apps/releases/download/beertorrtv-v2.4/beertorr-tv-v2.4.apk",
-      "whatsNew": "Background download with progress on torrent card.",
-      "sha256": "7fde32c3171f2db4c30e278349eb6d37b8f76e7f0d7cb586c23e595655ebaa6f",
-      "size": 183990292
+      "versionName": "2.5",
+      "versionCode": 45,
+      "apk": "https://github.com/beer-apps-al/beer-apps/releases/download/beertorrtv-v2.5/beertorr-tv-v2.5.apk",
+      "whatsNew": "Startup fix + crash log.",
+      "sha256": "c99e7d03156501a726f1f31522f0e18834af2798daeea478cb8bec146daa70e8",
+      "size": 183994388
     }
   }
 }
