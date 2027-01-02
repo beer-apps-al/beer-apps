@@ -33,11 +33,11 @@
       "size": 1543894
     },
     "pdfdepot": {
-      "versionName": "1.46",
-      "versionCode": 47,
-      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/pdf-depot-v1.46.apk",
-      "whatsNew": "Split: tap a part card in Preview to see all its pages; new Select pages mode — mark pages by thumbnails and extract them",
-      "sha256": "2003f38a364a8ceea8bef98ccf2efcc42268d1d28e3235fa9856e0cafb8d161b",
+      "versionName": "1.47",
+      "versionCode": 48,
+      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/pdf-depot-v1.47.apk",
+      "whatsNew": "Split opens faster on large PDFs: Select pages thumbnails now load only when that mode is chosen",
+      "sha256": "c8225453539decb2bb317114093429718046490124984b9aad78c5aacaba3778",
       "size": 18842077
     },
     "beertorr": {
