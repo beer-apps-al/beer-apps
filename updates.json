@@ -41,11 +41,11 @@
       "size": 18842077
     },
     "beertorr": {
-      "versionName": "2.1",
-      "versionCode": 41,
-      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/beertorr-v2.1.apk",
-      "whatsNew": "Light build for phone/tablet. Torrent list cleanup, inactive torrents stopped.",
-      "sha256": "2aa19e70c34f02b676439b40f8bc40bedc43d1043cc1519788f2ed0f5639fac8",
+      "versionName": "2.2",
+      "versionCode": 42,
+      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/beertorr-v2.2.apk",
+      "whatsNew": "Compact torrent cards.",
+      "sha256": "5c523cf1ace48c3cb331244e62a5bca4e26c4887286c81f191ca6a8088316e1f",
       "size": 14201246
     },
     "beertorrtv": {
