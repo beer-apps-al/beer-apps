@@ -41,11 +41,11 @@
       "size": 18842077
     },
     "beertorr": {
-      "versionName": "1.38",
-      "versionCode": 39,
-      "apk": "https://github.com/beer-apps-al/beer-apps/releases/download/beertorr-v1.38/beertorr-v1.38.apk",
-      "whatsNew": "Firefox browser engine inside BeerTorr. Torrent list: delete, now-playing highlight, Play on every card. Only the playing torrent downloads. Playback start fixes.",
-      "sha256": "eaee1fb1d9884db0b68fbd21eaeaf27ce08dfdbb13272306bd27dd011cffee8d",
+      "versionName": "2.0",
+      "versionCode": 40,
+      "apk": "https://github.com/beer-apps-al/beer-apps/releases/download/beertorr-v2.0/beertorr-v2.0.apk",
+      "whatsNew": "BeerTorr 2.0: Firefox browser engine inside, torrent list cleanup, inactive torrents stopped.",
+      "sha256": "ea597b591c50380d1c22d444553a5719b67ec54882cd956e6147d4a3f7438a26",
       "size": 183986196
     }
   }
