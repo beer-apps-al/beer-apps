@@ -41,12 +41,12 @@
       "size": 18842077
     },
     "beertorr": {
-      "versionName": "1.36",
-      "versionCode": 37,
-      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/beertorr-v1.36.apk",
-      "whatsNew": "Faster video start. Browser: Chrome identity, Cloudflare checks and NHL.com fixed.",
-      "sha256": "f44e915b54ece0f81a06149cfdc05a7f4fbea120e8306ad75461017037916430",
-      "size": 14184862
+      "versionName": "1.37",
+      "versionCode": 38,
+      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/beertorr-v1.37.apk",
+      "whatsNew": "Browser: Open in Chrome tab button for Cloudflare sites.",
+      "sha256": "523df7c8262a7dd7c7f8bd19ce64e1f8e21179cbc34bfc276238f7b7132bade5",
+      "size": 14201246
     }
   }
 }
