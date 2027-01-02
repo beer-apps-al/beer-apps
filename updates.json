@@ -47,6 +47,14 @@
       "whatsNew": "Light build for phone/tablet. Torrent list cleanup, inactive torrents stopped.",
       "sha256": "2aa19e70c34f02b676439b40f8bc40bedc43d1043cc1519788f2ed0f5639fac8",
       "size": 14201246
+    },
+    "beertorrtv": {
+      "versionName": "2.1",
+      "versionCode": 41,
+      "apk": "https://github.com/beer-apps-al/beer-apps/releases/download/beertorrtv-v2.1/beertorr-tv-v2.1.apk",
+      "whatsNew": "TV build with Firefox browser engine. Torrent list cleanup, inactive torrents stopped.",
+      "sha256": "6044e62abf6261baf826a8ff442f58d9b716da4231bee5e3a6b60a0dc82a5d80",
+      "size": 183990292
     }
   }
 }
