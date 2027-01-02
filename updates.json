@@ -41,11 +41,11 @@
       "size": 18842077
     },
     "beertorr": {
-      "versionName": "2.3",
-      "versionCode": 43,
-      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/beertorr-v2.3.apk",
-      "whatsNew": "Fix: playing torrent is never unloaded.",
-      "sha256": "3580e081e3b43eb0e8f6272598d990b8e7e583f99448874621bea1ee5d16184c",
+      "versionName": "2.4",
+      "versionCode": 44,
+      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/beertorr-v2.4.apk",
+      "whatsNew": "Background download with progress on torrent card.",
+      "sha256": "5aba39092c88453f22a409c8b7f7d0071d705d0e3d0c9b04704465c21d535197",
       "size": 14201246
     },
     "beertorrtv": {
