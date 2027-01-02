@@ -49,12 +49,12 @@
       "size": 14201246
     },
     "beertorrtv": {
-      "versionName": "2.1",
-      "versionCode": 41,
-      "apk": "https://github.com/beer-apps-al/beer-apps/releases/download/beertorrtv-v2.1/beertorr-tv-v2.1.apk",
-      "whatsNew": "TV build with Firefox browser engine. Torrent list cleanup, inactive torrents stopped.",
-      "sha256": "6044e62abf6261baf826a8ff442f58d9b716da4231bee5e3a6b60a0dc82a5d80",
-      "size": 183990292
+      "versionName": "2.2",
+      "versionCode": 42,
+      "apk": "https://github.com/beer-apps-al/beer-apps/releases/download/beertorrtv-v2.2/beertorr-tv-v2.2.apk",
+      "whatsNew": "Compact torrent cards.",
+      "sha256": "0f8be35f227a9fafeaa7c53e2a90ba4a2b25c5ce38a531c4415da965245d9dea",
+      "size": 183986196
     }
   }
 }
