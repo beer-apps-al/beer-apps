@@ -41,12 +41,12 @@
       "size": 18842077
     },
     "beertorr": {
-      "versionName": "2.0",
-      "versionCode": 40,
-      "apk": "https://github.com/beer-apps-al/beer-apps/releases/download/beertorr-v2.0/beertorr-v2.0.apk",
-      "whatsNew": "BeerTorr 2.0: Firefox browser engine inside, torrent list cleanup, inactive torrents stopped.",
-      "sha256": "ea597b591c50380d1c22d444553a5719b67ec54882cd956e6147d4a3f7438a26",
-      "size": 183986196
+      "versionName": "2.1",
+      "versionCode": 41,
+      "apk": "https://raw.githubusercontent.com/beer-apps-al/beer-apps/main/apk/beertorr-v2.1.apk",
+      "whatsNew": "Light build for phone/tablet. Torrent list cleanup, inactive torrents stopped.",
+      "sha256": "2aa19e70c34f02b676439b40f8bc40bedc43d1043cc1519788f2ed0f5639fac8",
+      "size": 14201246
     }
   }
 }
